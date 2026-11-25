@@ -14,11 +14,11 @@
 
 | | |
 |---|---|
-| **Name** | Pravin Mishra |
-| **LinkedIn** | [pravin-mishra-aws-trainer](https://www.linkedin.com/in/pravin-mishra-aws-trainer/) |
-| **Location** | Helsinki, Finland |
-| **Background** | Cloud, DevOps & AI Consultant |
-| **Goal** | Train 10,000+ DevOps professionals |
+| **Name** | Adegbite Oluwaseyi |
+| **LinkedIn** | [Adegbite Oluwaseyi Ayomipo](https://www.linkedin.com/in/oluwaseyi-adegbite-89503180/) |
+| **Location** | Lagos, Nigeria |
+| **Background** | Cloud, DevOps & Network Engineer |
+| **Goal** | Become professional Devops Engineer, Devops Consultant |
 
 ---
 
