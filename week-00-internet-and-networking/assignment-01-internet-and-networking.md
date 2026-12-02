@@ -14,8 +14,44 @@ You're new to DevOps and will frequently encounter technical questions. ChatGPT 
 
 Write a clear ChatGPT prompt to help you understand:
 
-> "What is a protocol in networking? Explain with a simple real-life example."
+> "A network protocol is a set of rules that devices follow to communicate and exchange information with one another.
 
+Think about it this way:
+
+Imagine you are in Nigeria and you want to communicate with someone in the United States.
+
+You both need to understand the language being used. You also need to agree on how to communicate.
+
+For example:
+- You speak English.
+- The other person understands English.
+- You agree on how to exchange information.
+- You both understand when a conversation starts and ends.
+Without common rules, communication becomes difficult.
+
+Computers work in a similar way!
+
+A laptop, server, router, mobile phone or cloud server needs agreed rules before it can communicate with another device.
+
+Those agreed rules are called network protocols."
+
+
+`A simple real-life example: Sending a parcel`
+Imagine you want to send a parcel from Lagos to London.
+
+![parcel](./screenshots/Task00/image.png)
+
+For the parcel to reach its destination successfully, certain rules must be followed.
+1. You package the parcel properly.
+2. You write the receiver's address.
+3. You hand it over to a delivery company.
+4. The delivery company transports it.
+5. The receiver collects the parcel.
+Now imagine the delivery company doesn't understand addresses, doesn't know where to deliver parcels and has no delivery procedures.
+
+There would be chaos!
+
+Networking protocols solve similar problems.
 Take a screenshot of your interaction showing:
 
 * Your detailed prompt (with clear expectations)
@@ -23,18 +59,19 @@ Take a screenshot of your interaction showing:
 
 ## Screenshot
 
-Save your screenshot in the `screenshots` folder and update the file name below.
 
-![Task 1 Screenshot](screenshots/task-1-chatgpt.png)
+![Task00](<screenshots/Task00/task 1chatgpt.png>)
 
 
-Replace `task-1-chatgpt.png` with your actual screenshot file name.
 
----
 
 ## What I Learned (2–3 lines)
 
-Add your answer here...
+A network protocol is a set of standard rules that govern how two or more network devices communicate and exchange data.
+
+Different protocols, such as IP, TCP, UDP, DNS, HTTP and HTTPS, have specific functions that make network communication possible.
+
+Each protocol performs a particular role at different stages of communication, depending on where and how it is implemented in a network.
 
 ---
 
@@ -59,9 +96,14 @@ Write a short explanation (**100–150 words**) that includes:
 
 ## Answer
 
-Add your answer here...
+When a user in the USA wants to access EpicReads, they get their laptop or any internet-enabled device and enter the website's domain name into a browser. First, DNS translates the domain name into an IP address, which identifies the destination server hosted in Finland.
 
----
+The browser initiates communication with the server using the TCP/IP protocol suite. TCP ensures reliable and ordered data delivery, while IP handles addressing and routing.
+
+Through packet switching, data is broken into smaller packets that travel across different networks towards the USA, where they are reassembled.
+
+Finally, HTTP allows the browser and server to exchange information, while HTTPS uses TLS encryption to protect the communication and allow users to browse EpicReads securely.
+
 
 # 🏗️ Task 3: Application Architecture & Stack
 
@@ -91,29 +133,26 @@ EpicReads bookstore has two application versions:
 
 Save your diagram image in the `screenshots` folder and update the file name below.
 
-![Application Architecture Diagram](screenshots/task-3-diagram.png)
+![alt text](screenshots/Task00/Task3(Tier).png)
 
-
-Replace `task-3-diagram.png` with your actual diagram file name.
-
----
+![alt text](<screenshots/Task00/Task3( tier3).png>)
 
 ## Technologies Used
 
 ### Frontend
 
-* Add your answer here...
-* Add your answer here...
+* JavaScript
+*  React
 
 ### Backend
 
-* Add your answer here...
-* Add your answer here...
+* Python Django
+* Node.js Express
 
 ### Database
 
-* Add your answer here...
-* Add your answer here...
+* MySQL,
+* PostgreSQL
 
 ---
 
