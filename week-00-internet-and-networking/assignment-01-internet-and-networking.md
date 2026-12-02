@@ -60,8 +60,7 @@ Take a screenshot of your interaction showing:
 ## Screenshot
 
 
-![Task00](<screenshots/Task00/task 1chatgpt.png>)
-
+![Task00](./screenshots/Task00/task%201chatgpt.png)
 
 
 
@@ -133,9 +132,9 @@ EpicReads bookstore has two application versions:
 
 Save your diagram image in the `screenshots` folder and update the file name below.
 
-![alt text](screenshots/Task00/Task3(Tier).png)
+![alt text](./screenshots/Task00/Task3(Tier).png)
 
-![alt text](<screenshots/Task00/Task3( tier3).png>)
+![alt text](./screenshots/Task00/Task3(%20tier3).png)
 
 ## Technologies Used
 
