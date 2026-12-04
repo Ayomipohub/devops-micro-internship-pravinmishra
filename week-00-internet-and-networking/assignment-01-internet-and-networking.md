@@ -217,17 +217,11 @@ ls
 ⚠️ **Important:** The screenshot must show your username or another identifiable detail to confirm it is your environment.
 
 ## Screenshot
-
-Save your screenshot in the `screenshots` folder and update the file name below.
-
-![VS Code Setup Screenshot](screenshots/task-5-vscode.png)
-
-
-Replace `task-5-vscode.png` with your actual screenshot file name.
-
+![VS Code Setup Screenshot](./screenshots/Task00/vscode.png)
 ---
 
 # 🔗 Task 6: Publish Your Assignment as a LinkedIn Post
+
 
 ## Objective
 
