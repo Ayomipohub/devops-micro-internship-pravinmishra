@@ -180,7 +180,11 @@ In **50–100 words**, explain in your own words:
 
 ## Answer
 
-Add your answer here...
+DNS (Domain Name System) as the name implies is the phonebook of internet that translates easy-to-remember domain names, such as epicreads.com, into IP addresses that computers use to locate servers. This allows users to access websites using names instead of remembering IP addresses.
+
+I will explain to my dear friend in order for him to connect epicreads.com to the IPv4 address 52.172.142.222, he will  use an A (Address) Record. An A record is specifically designed to map a domain name to an IPv4 address. When a user enters epicreads.com in a browser, DNS uses the A record to find the server at 52.172.142.222 and direct the request there. 
+
+`NOTE`:The website's port (3000) is not handled by DNS; it is managed separately through the application URL or a web server/reverse proxy configuration.
 
 ---
 
